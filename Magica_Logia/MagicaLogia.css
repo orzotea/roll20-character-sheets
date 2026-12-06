@@ -129,8 +129,12 @@ img{
 .floot-roll-box table td {vertical-align:middle;}
 .floot-roll-box .roll-left button[type=action],
 .floot-roll-box .roll-right button[type=roll] {height:20px; width:20px; line-height:20px; font-size:1.1em; margin:0; padding:0;}
-.floot-roll-box .roll-left button[type=action]:before {font-family: "dicefontd20";
-    content: "t";}
+.floot-roll-box .roll-left button[type=action]:before {font-family: "dicefontd6";
+    content: "f";}
+/* MP·각종 표(Modulation/Fate Conversion/Scene/Fumble/Event) 굴림 버튼 아이콘 */
+.charsheet button[type=roll].dice-roll::before,
+.charsheet button[type=roll].old-roll::before {font-family: "dicefontd6";
+    content: "f";}
 
 
 .spell-table {position:relative; padding:26px 20px 20px; background:url('https://i.imgur.com/D6OiWLf.png') no-repeat 50% 50%; background-size:100% 100%; box-sizing:border-box;}
@@ -2081,6 +2085,10 @@ button[type=action].old-roll {
 }
 
 button[type=action].old-roll::before {
-	font-family: "dicefontd20";
-    content: "t";
+	font-family: "dicefontd6";
+    content: "f";
+}
+button[type=action].old-roll.old-roll-info::before {
+	font-family: "Pictos";
+    content: "w";
 }
